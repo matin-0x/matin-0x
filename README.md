@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Matin 👋
 
-<!--
-**matin-0x/matin-0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud Security Engineer from Pune, India.
 
-Here are some ideas to get you started:
+## What I'm learning
+- AWS: IAM, EC2, S3, VPC
+- Networking: TCP/IP, DNS, firewalls
+- Linux and command line
+- Python for security and automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- IBM: Fundamentals of Cybersecurity
+- IBM: Getting Started with Cybersecurity
+
+## Projects
+- [cloud-security-notes](https://github.com/matin-0x/cloud-security-notes): my notes, labs, and projects
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/matin-shaikh-a3285542a)
+
+
